@@ -26,7 +26,7 @@ jobs:
         run: |
           mkdir -p results reports
           jmeter/bin/jmeter -n \
-            -t tests/load_test.jmx \
+            -t tests/TestPlan.jmx \
             -l results/results.jtl \
             -e -o reports/
 
